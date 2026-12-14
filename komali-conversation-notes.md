@@ -17,7 +17,8 @@ Learned by Komali (Senthil's WhatsApp assistant) on 2026-12-13 from Senthil's co
 | kaai keroryo / kai kerariyo / kal keroryo | "How are you?" | Full: "Kaai kerariyo, aski thenu savuriyam yaa?" = "How are you? How is everything going?" (hanomatimes.com). |
 | savuriyam | health / wellbeing | Dictionary form `savriyam` (Health.csv, ꢱꢮ꣄ꢬꢶꢫꢪ꣄ / ஸௌரியம்), from Sanskrit *saukhyam* (su + kha, comfort/ease). |
 | solovar hoiyiro | "Is it morning yet?" | `ho/hoi` = become/happen; `-ro` marks the question. The earlier Sanskrit-root guess "soma-vāra / Monday" was wrong — discarded. (`so'mvaar` in Time.csv really is Monday, but not this phrase.) |
-| me thure signadhi khalaro | "I am playing with you" | `thure` = your, `khalaro` = take this; `signadhi` still unresolved. |
+| me thure singhadi khalaro | "I am playing with you" | `thure` = your, `singhadi` = friend (Senthil confirmed; his earlier "signadhi" was a typo), `khalaro` = take this. Dictionary: `singati` (Concepts.csv) = friend. |
+| thure naav kayo | "What is your name?" | Matches corpus `tore naav kaayo?` = "What is your name?" (pron.csv). `thure/tore` = your, `naav` = name (not the dictionary's "boat"), `kayo/kaayo` = what. |
 | thogo Sourashtra vatoo keroto kalai ya? | "Do you know how to speak in Sourashtra?" | `thogo` = to you, `vatto` = word (Education.csv, ꢮꢡ꣄ꢡꣁ). The dictionary hit `keroto` = "male monkey" is a false match. |
 | mogo sourashtra vatto keroto kalai | "I can speak Sourashtra" | `mogo` = me, `vatto` = word. Companion to the question above. |
 | raddhi khato aav | "come eat at night" = have dinner | The usual native idiom. `raadi/raddhi` = night (Time.csv: ꢬꢵꢣꢶ / ராதி, "night"), `khato/khaa` = eat (Simple-Verbs.csv: ꢓꢵ / கா2), `aav` = come. |
@@ -33,7 +34,7 @@ Learned by Komali (Senthil's WhatsApp assistant) on 2026-12-13 from Senthil's co
 
 - Senthil asked Komali to practise ~25 Sourashtra sentences a day, ask for meanings of unknown words, keep them in a draft dictionary, and only move approved entries into the main dictionary after expert review.
 - A 56-page lesson PDF, `sauraaShTra bhaaShaa vattaan` (ꢱꣃꢬꢵꢰ꣄ꢜ꣄ꢬ ꢨꢵꢰꢵ, ꢲꢳ꣄ꢡ꣄ꢡꢵ), with Tamil/English glosses was found in the Hermes cache as a possible practice source.
-- Still unresolved: `thure naav kayo` and `signadhi`. Do not bluff; ask Senthil.
+- No unresolved phrases right now: `thure naav kayo` ("What is your name?") and `singhadi` (friend) were confirmed by Senthil on 2026-12-13. Do not bluff on future unknowns; ask Senthil.
 
 ## References
 
