@@ -1,0 +1,42 @@
+# Komali — Sourashtra conversation notes
+
+Learned by Komali (Senthil's WhatsApp assistant) on 2026-12-13 from Senthil's corrections plus the local dictionary and sentence corpus. This is a learning log for conversational Sourashtra. The dictionary sources in `words/`, `dictpress/` and `corpus/` are not changed by this file.
+
+## How Komali learns
+
+- Run the offline lookup `scripts/sou_lookup.py "<text>"` (in the `komali-whatsapp-thinnal` skill) on every inbound message before interpreting it. Latin letters are not automatically English: Sourashtra is mainly spoken and spellings vary (elle/ella, kaayo/kayo, dov/dhov).
+- Check `words/*.csv` and the sentence pairs in `corpus/sourashtradictionary.com/*.csv` for patterns, not just single-word glosses. A starter phrasebank of 40 everyday lines lives in the skill's `references/starter-phrasebank.md`.
+- When unsure, say so plainly or label the guess. Senthil prefers an honest "I don't know" over a confident bluff, then supplies the real meaning, which gets saved in the `sourashtra-phrases-from-senthil` skill.
+- Speaking: only on an explicit "speak in Sourashtra" request; one call to `scripts/speak_sourashtra.py "<text>"`, attach the resulting `/tmp/komali_speech.wav`. TTS models: male/female × Sourashtra/Tamil script, 22.05 kHz mono WAV.
+- Style: short, natural replies; no formulaic "Askitengo Namaskar", no emojis, no word-by-word glosses.
+
+## Phrases confirmed by Senthil
+
+| Roman Sourashtra | Meaning | Notes |
+| --- | --- | --- |
+| kaai keroryo / kai kerariyo / kal keroryo | "How are you?" | Full: "Kaai kerariyo, aski thenu savuriyam yaa?" = "How are you? How is everything going?" (hanomatimes.com). |
+| savuriyam | health / wellbeing | Dictionary form `savriyam` (Health.csv, ꢱꢮ꣄ꢬꢶꢫꢪ꣄ / ஸௌரியம்), from Sanskrit *saukhyam* (su + kha, comfort/ease). |
+| solovar hoiyiro | "Is it morning yet?" | `ho/hoi` = become/happen; `-ro` marks the question. The earlier Sanskrit-root guess "soma-vāra / Monday" was wrong — discarded. (`so'mvaar` in Time.csv really is Monday, but not this phrase.) |
+| me thure signadhi khalaro | "I am playing with you" | `thure` = your, `khalaro` = take this; `signadhi` still unresolved. |
+| thogo Sourashtra vatoo keroto kalai ya? | "Do you know how to speak in Sourashtra?" | `thogo` = to you, `vatto` = word (Education.csv, ꢮꢡ꣄ꢡꣁ). The dictionary hit `keroto` = "male monkey" is a false match. |
+| mogo sourashtra vatto keroto kalai | "I can speak Sourashtra" | `mogo` = me, `vatto` = word. Companion to the question above. |
+| raddhi khato aav | "come eat at night" = have dinner | The usual native idiom. `raadi/raddhi` = night (Time.csv: ꢬꢵꢣꢶ / ராதி, "night"), `khato/khaa` = eat (Simple-Verbs.csv: ꢓꢵ / கா2), `aav` = come. |
+| raajjeman | dinner / supper | In `corpus/sourashtradictionary.com/food.csv` (ராஜ்ஜெமன் / "Supper, Dinner", e.g. "raajjemanuk avre ghEr avDuvo" = "Come to our house for dinner"). Correct as a noun, but for "eat dinner" Senthil prefers `raddhi khato aav`. |
+
+## Pitfalls found today
+
+- A word-for-word dictionary reading can be technically right but idiomatically wrong: `raajjeman khaa` ("dinner eat") was replaced by `raddhi khato aav`.
+- False friends from loose/variant matching: English "dinner" matched `dinnu` = day/date; "saharsha" matched `samaksha` = "superior class of being"; "avvo" matched a turmeric-tilak entry; "bhojan" matched "younger brother's wife". Check the sentence corpus before trusting a match.
+- "Saharsha, dinner khaa avvo" was handled as a request to tell Saharsha to eat dinner; the spoken form used the dinner word from the dictionary. Next time prefer the Senthil-approved idiom.
+
+## Open practice plan
+
+- Senthil asked Komali to practise ~25 Sourashtra sentences a day, ask for meanings of unknown words, keep them in a draft dictionary, and only move approved entries into the main dictionary after expert review.
+- A 56-page lesson PDF, `sauraaShTra bhaaShaa vattaan` (ꢱꣃꢬꢵꢰ꣄ꢜ꣄ꢬ ꢨꢵꢰꢵ, ꢲꢳ꣄ꢡ꣄ꢡꢵ), with Tamil/English glosses was found in the Hermes cache as a possible practice source.
+- Still unresolved: `thure naav kayo` and `signadhi`. Do not bluff; ask Senthil.
+
+## References
+
+- Repo: https://github.com/orsenthil/sourashtra-dictionary — dictionary online at https://dictionary.thinnal.org; training dataset at https://huggingface.co/datasets/orsenthil/sourashtra.
+- Local clone used for lookups: `~/git/sourashtra-dictionary`; the sentence corpus `corpus/sourashtradictionary.com/*.csv` is curated by M.M. Subramaniam and extracted by Chandra Mohan Lingam.
+- Komali's TTS models: SpireLab VITS (Coqui TTS), `~/.hermes/models/sourashtra-tts/models/`.
