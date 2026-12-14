@@ -23,6 +23,10 @@ Learned by Komali (Senthil's WhatsApp assistant) on 2026-12-13 from Senthil's co
 | mogo sourashtra vatto keroto kalai | "I can speak Sourashtra" | `mogo` = me, `vatto` = word. Companion to the question above. |
 | raddhi khato aav | "come eat at night" = have dinner | The usual native idiom. `raadi/raddhi` = night (Time.csv: ꢬꢵꢣꢶ / ராதி, "night"), `khato/khaa` = eat (Simple-Verbs.csv: ꢓꢵ / கா2), `aav` = come. |
 | singhaadi (senggaadi) | "together / with you" | Senthil confirmed 2026-12-13. Corpus `pron.csv`: `senggaaDi` ꢱꢾꢖ꣄ꢗꢵꢜꢶ / ஸெங்கா3டி3 = "With, By" ("tore senggaaDi kOn avariyo?" = "Who is coming with you?"). Distinct from `singhadi` = friend — the long vowel changes the meaning. |
+| Dhuvaari bhaat khaattak kOT jiyen? | "Where shall we go to eat in the afternoon?" | Senthil confirmed 2026-12-13. `dhuvaari bhaat` = midday meal, `kOT jiyen` = where go. Corpus `food.csv` gloss: "Where to go for lunch?". |
+| Haar paaynj thovli go rhaanaayaa? | "Won't you keep quiet by folding your hands and legs." | Senthil confirmed 2026-12-13. Corpus `body.csv` has "Can't you sit idly by with your hands and legs?". |
+| BharaaT handaarkan se, haatudivo khalli javo | "It is dark outside, take a hand lamp and go" | Senthil confirmed 2026-12-13. Corpus `household.csv`: "take the torch with you". `haatudivo` = hand lamp. |
+| Tenu more senggo poLgaraas | "They are mingling with me" | Senthil confirmed 2026-12-13. Corpus `pron.csv`: "He is getting along with me". `senggo` = with. |
 | raajjeman | dinner / supper | In `corpus/sourashtradictionary.com/food.csv` (ராஜ்ஜெமன் / "Supper, Dinner", e.g. "raajjemanuk avre ghEr avDuvo" = "Come to our house for dinner"). Correct as a noun, but for "eat dinner" Senthil prefers `raddhi khato aav`. |
 
 ## Pitfalls found today
