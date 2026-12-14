@@ -22,12 +22,14 @@ Learned by Komali (Senthil's WhatsApp assistant) on 2026-12-13 from Senthil's co
 | thogo Sourashtra vatoo keroto kalai ya? | "Do you know how to speak in Sourashtra?" | `thogo` = to you, `vatto` = word (Education.csv, ꢮꢡ꣄ꢡꣁ). The dictionary hit `keroto` = "male monkey" is a false match. |
 | mogo sourashtra vatto keroto kalai | "I can speak Sourashtra" | `mogo` = me, `vatto` = word. Companion to the question above. |
 | raddhi khato aav | "come eat at night" = have dinner | The usual native idiom. `raadi/raddhi` = night (Time.csv: ꢬꢵꢣꢶ / ராதி, "night"), `khato/khaa` = eat (Simple-Verbs.csv: ꢓꢵ / கா2), `aav` = come. |
+| singhaadi (senggaadi) | "together / with you" | Senthil confirmed 2026-12-13. Corpus `pron.csv`: `senggaaDi` ꢱꢾꢖ꣄ꢗꢵꢜꢶ / ஸெங்கா3டி3 = "With, By" ("tore senggaaDi kOn avariyo?" = "Who is coming with you?"). Distinct from `singhadi` = friend — the long vowel changes the meaning. |
 | raajjeman | dinner / supper | In `corpus/sourashtradictionary.com/food.csv` (ராஜ்ஜெமன் / "Supper, Dinner", e.g. "raajjemanuk avre ghEr avDuvo" = "Come to our house for dinner"). Correct as a noun, but for "eat dinner" Senthil prefers `raddhi khato aav`. |
 
 ## Pitfalls found today
 
 - A word-for-word dictionary reading can be technically right but idiomatically wrong: `raajjeman khaa` ("dinner eat") was replaced by `raddhi khato aav`.
 - False friends from loose/variant matching: English "dinner" matched `dinnu` = day/date; "saharsha" matched `samaksha` = "superior class of being"; "avvo" matched a turmeric-tilak entry; "bhojan" matched "younger brother's wife". Check the sentence corpus before trusting a match.
+- Vowel length changes meaning: `singhadi` = friend, `singhaadi` = together/with you. Do not collapse them when reading romanized Sourashtra.
 - "Saharsha, dinner khaa avvo" was handled as a request to tell Saharsha to eat dinner; the spoken form used the dinner word from the dictionary. Next time prefer the Senthil-approved idiom.
 
 ## Open practice plan
