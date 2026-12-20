@@ -14,7 +14,8 @@ Learned by Komali (Senthil's WhatsApp assistant) on 2026-12-13 from Senthil's co
 
 | Roman Sourashtra | Meaning | Notes |
 | --- | --- | --- |
-| kaai keroryo / kai kerariyo / kal keroryo | "How are you?" | Full: "Kaai kerariyo, aski thenu savuriyam yaa?" = "How are you? How is everything going?" (hanomatimes.com). |
+| kaai kerariyo / kai keroryo (kaai kerariyi) | "What are you doing?" | CORRECTED by Suriya 2026-12-18. Komali first took it as "How are you?" from hanomatimes.com's "Kaai kerariyo, aski thenu savuriyam yaa?" = "What are you doing? How is everything going?" The "How are you?" gloss was wrong — discard it. `kal keroryo` was Komali's typo, not a real phrase. |
+| thumi sowriyam ya | "How are you?" | Suriya confirmed 2026-12-18, correcting Komali. `thumi/tumi` = you, `sowriyam/savuriyam` = health/wellbeing; literally "you health (are) what". Use this for "How are you?", not `kaai kerariyo`. |
 | savuriyam | health / wellbeing | Dictionary form `savriyam` (Health.csv, ꢱꢮ꣄ꢬꢶꢫꢪ꣄ / ஸௌரியம்), from Sanskrit *saukhyam* (su + kha, comfort/ease). |
 | solovar hoiyiro | "Is it morning yet?" | `ho/hoi` = become/happen; `-ro` marks the question. The earlier Sanskrit-root guess "soma-vāra / Monday" was wrong — discarded. (`so'mvaar` in Time.csv really is Monday, but not this phrase.) |
 | me thure singhadi khalaro | "I am playing with you" | `thure` = your, `singhadi` = friend (Senthil confirmed; his earlier "signadhi" was a typo), `khalaro` = take this. Dictionary: `singati` (Concepts.csv) = friend. |
