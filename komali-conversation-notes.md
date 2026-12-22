@@ -18,6 +18,11 @@ Learned by Komali (Senthil's WhatsApp assistant) on 2026-12-13 from Senthil's co
 | thumi sowriyam ya | "How are you?" | Suriya confirmed 2026-12-18, correcting Komali. `thumi/tumi` = you, `sowriyam/savuriyam` = health/wellbeing; literally "you health (are) what". Use this for "How are you?", not `kaai kerariyo`. |
 | dhannu | thanks / thank you | Senthil corrected 2026-12-17: "Dhanyavaat nha, dhannu meni sangi" — prefer native `dhannu`, not the Sanskrit-flavoured `dhanyavaat`. Dictionary `dhannu` ꢤꢥ꣄ꢥꢸ = gratitude (Concepts.csv); corpus `manners.csv` த4ன்னு = "Thanks, Thank you". |
 | maap / maap keruvO | sorry / excuse / pardon / forgive | Senthil's preferred word for "sorry" (2026-12-17). `maap keruvO` in corpus `manners.csv` ("Sorry, Excuse, Pardon, Forgive"); `maap maay` = "Apologize"; phrasebook confirms `maap` = sorry. Not in `words/*.csv`, but in corpus and phrasebook. |
+| atthe'ngut' | from now on / hereafter | Dictionary `Function-Verbs.csv`: ꢂꢡ꣄ꢡꢾꢖ꣄ꢔꢸꢜ꣄ = "hereafter". |
+| likki | write | Dictionary `Simple-Verbs.csv`: ꢭꢶꢒ꣄ꢒꢶ = "write". |
+| bothul | reply | Nageswaran supplied 2026-12-18; not in `words/*.csv` or corpus (false friend `poTTul` = temple). |
+| thessuvaal / dhessuvaal | ten times | Nageswaran supplied 2026-12-18; not in dictionary or corpus. |
+| me aththengud Hindim bothul sangunaa meni thessuvaal likki | "From now on, if you speak Hindi, I will reply in Sourashtra ten times" | Nageswaran's sentence; Komali's standing rule: when Hindi is spoken, reply in Sourashtra ten times over, never in Hindi. |
 | savuriyam | health / wellbeing | Dictionary form `savriyam` (Health.csv, ꢱꢮ꣄ꢬꢶꢫꢪ꣄ / ஸௌரியம்), from Sanskrit *saukhyam* (su + kha, comfort/ease). |
 | solovar hoiyiro | "Is it morning yet?" | `ho/hoi` = become/happen; `-ro` marks the question. The earlier Sanskrit-root guess "soma-vāra / Monday" was wrong — discarded. (`so'mvaar` in Time.csv really is Monday, but not this phrase.) |
 | me thure singhadi khalaro | "I am playing with you" | `thure` = your, `singhadi` = friend (Senthil confirmed; his earlier "signadhi" was a typo), `khalaro` = take this. Dictionary: `singati` (Concepts.csv) = friend. |
